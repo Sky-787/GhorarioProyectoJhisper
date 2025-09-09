@@ -1,0 +1,32 @@
+{
+  "annotations": {
+    "changelogDate": "20250909203229"
+  },
+  "applications": ["miapp"],
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "nombreCompleto",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "correo",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "unique"]
+    },
+    {
+      "fieldName": "edad",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "fechaRegistro",
+      "fieldType": "Instant"
+    }
+  ],
+  "name": "Usuario",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

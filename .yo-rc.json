@@ -1,0 +1,21 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "miapp",
+    "buildTool": "maven",
+    "clientFramework": "angular",
+    "databaseType": "sql",
+    "devDatabaseType": "h2Disk",
+    "entities": ["Usuario", "EstadoTarea", "Tarea"],
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "Njk1OTM2NmZjMjk3MDU3OGI1MzQ2N2JhNjk1NWFjNzkyOGQxNmY4NGVmNDJiYmExZjliZDI2YzcwNDdmYjFiYzE4M2RiZjMyZDgzZWY2MzMwNmU5M2U5ZTZkMzMzNmI5ZGE1MmQ0N2FkY2M0MjE1ZjNlYjg3YTA5Y2Y3NjM3MmE=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1757450069000,
+    "monorepository": true,
+    "nativeLanguage": "en",
+    "packageName": "com.miempresa.miapp",
+    "prodDatabaseType": "postgresql",
+    "skipCommitHook": true
+  }
+}

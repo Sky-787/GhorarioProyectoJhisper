@@ -1,0 +1,46 @@
+<div class="d-flex justify-content-center">
+  <div class="col-8">
+    @if (usuario(); as usuarioRef) {
+      <div>
+        <h2 data-cy="usuarioDetailsHeading"><span jhiTranslate="miappApp.usuario.detail.title">Usuario</span></h2>
+
+        <hr />
+
+        <jhi-alert-error />
+
+        <jhi-alert />
+
+        <dl class="row-md jh-entity-details">
+          <dt><span jhiTranslate="global.field.id">ID</span></dt>
+          <dd>
+            <span>{{ usuarioRef.id }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.usuario.nombreCompleto">Nombre Completo</span></dt>
+          <dd>
+            <span>{{ usuarioRef.nombreCompleto }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.usuario.correo">Correo</span></dt>
+          <dd>
+            <span>{{ usuarioRef.correo }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.usuario.edad">Edad</span></dt>
+          <dd>
+            <span>{{ usuarioRef.edad }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.usuario.fechaRegistro">Fecha Registro</span></dt>
+          <dd>
+            <span>{{ usuarioRef.fechaRegistro | formatMediumDatetime }}</span>
+          </dd>
+        </dl>
+
+        <button type="submit" (click)="previousState()" class="btn btn-info" data-cy="entityDetailsBackButton">
+          <fa-icon icon="arrow-left"></fa-icon>&nbsp;<span jhiTranslate="entity.action.back">Back</span>
+        </button>
+
+        <button type="button" [routerLink]="['/usuario', usuarioRef.id, 'edit']" class="btn btn-primary">
+          <fa-icon icon="pencil-alt"></fa-icon>&nbsp;<span jhiTranslate="entity.action.edit">Edit</span>
+        </button>
+      </div>
+    }
+  </div>
+</div>

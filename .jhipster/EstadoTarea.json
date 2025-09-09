@@ -1,0 +1,19 @@
+{
+  "annotations": {
+    "changelogDate": "20250909203329"
+  },
+  "applications": ["miapp"],
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "nombre",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "unique"]
+    }
+  ],
+  "name": "EstadoTarea",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

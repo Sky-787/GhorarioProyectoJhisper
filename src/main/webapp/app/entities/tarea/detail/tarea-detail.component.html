@@ -1,0 +1,46 @@
+<div class="d-flex justify-content-center">
+  <div class="col-8">
+    @if (tarea(); as tareaRef) {
+      <div>
+        <h2 data-cy="tareaDetailsHeading"><span jhiTranslate="miappApp.tarea.detail.title">Tarea</span></h2>
+
+        <hr />
+
+        <jhi-alert-error />
+
+        <jhi-alert />
+
+        <dl class="row-md jh-entity-details">
+          <dt><span jhiTranslate="global.field.id">ID</span></dt>
+          <dd>
+            <span>{{ tareaRef.id }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.tarea.titulo">Titulo</span></dt>
+          <dd>
+            <span>{{ tareaRef.titulo }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.tarea.descripcion">Descripcion</span></dt>
+          <dd>
+            <span>{{ tareaRef.descripcion }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.tarea.fechaCreacion">Fecha Creacion</span></dt>
+          <dd>
+            <span>{{ tareaRef.fechaCreacion | formatMediumDatetime }}</span>
+          </dd>
+          <dt><span jhiTranslate="miappApp.tarea.fechaLimite">Fecha Limite</span></dt>
+          <dd>
+            <span>{{ tareaRef.fechaLimite | formatMediumDatetime }}</span>
+          </dd>
+        </dl>
+
+        <button type="submit" (click)="previousState()" class="btn btn-info" data-cy="entityDetailsBackButton">
+          <fa-icon icon="arrow-left"></fa-icon>&nbsp;<span jhiTranslate="entity.action.back">Back</span>
+        </button>
+
+        <button type="button" [routerLink]="['/tarea', tareaRef.id, 'edit']" class="btn btn-primary">
+          <fa-icon icon="pencil-alt"></fa-icon>&nbsp;<span jhiTranslate="entity.action.edit">Edit</span>
+        </button>
+      </div>
+    }
+  </div>
+</div>

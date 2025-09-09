@@ -1,0 +1,37 @@
+application {
+  config {
+    baseName miapp
+    packageName com.miempresa.miapp
+    applicationType monolith
+    authenticationType jwt
+    databaseType sql
+    devDatabaseType h2Disk
+    prodDatabaseType postgresql
+    buildTool maven
+    clientFramework angular
+  }
+
+  entities * except Audit
+}
+
+entity Usuario {
+  nombreCompleto String required,
+  correo String required unique,
+  edad Integer,
+  fechaRegistro Instant
+}
+
+entity EstadoTarea {
+  nombre String required unique
+}
+
+entity Tarea {
+  titulo String required,
+  descripcion String maxlength(2000),
+  fechaCreacion Instant,
+  fechaLimite ZonedDateTime
+}
+
+dto * with mapstruct
+service all with serviceClass
+paginate * with pagination
